@@ -1,0 +1,2 @@
+# OZGE
+Somnimind projekt
